@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Bean (Green)",
+        "threshold": 1.0,
+        "rating": "Sensitive",
+        "scientificName": "Phaseolus vulgaris"
+    },
+    {
+        "name": "Carrot",
+        "threshold": 1.0,
+        "rating": "Sensitive",
+        "scientificName": "Daucus carota"
+    },
+    {
+        "name": "Onion",
+        "threshold": 1.2,
+        "rating": "Sensitive",
+        "scientificName": "Allium cepa"
+    },
+    {
+        "name": "Lettuce",
+        "threshold": 1.3,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Lactuca sativa"
+    },
+    {
+        "name": "Pepper",
+        "threshold": 1.5,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Capsicum annuum"
+    },
+    {
+        "name": "Corn (Sweet)",
+        "threshold": 1.7,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Zea mays"
+    },
+    {
+        "name": "Potato",
+        "threshold": 1.7,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Solanum tuberosum"
+    },
+    {
+        "name": "Cabbage",
+        "threshold": 1.8,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Brassica oleracea"
+    },
+    {
+        "name": "Celery",
+        "threshold": 1.8,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Apium graveolens"
+    },
+    {
+        "name": "Spinach",
+        "threshold": 2.0,
+        "rating": "Moderately Tolerant",
+        "scientificName": "Spinacia oleracea"
+    },
+    {
+        "name": "Tomato",
+        "threshold": 2.5,
+        "rating": "Moderately Tolerant",
+        "scientificName": "Solanum lycopersicum"
+    },
+    {
+        "name": "Broccoli",
+        "threshold": 2.8,
+        "rating": "Moderately Tolerant",
+        "scientificName": "Brassica oleracea"
+    },
+    {
+        "name": "Beet (Red)",
+        "threshold": 4.0,
+        "rating": "Tolerant",
+        "scientificName": "Beta vulgaris"
+    },
+    {
+        "name": "Zucchini",
+        "threshold": 4.7,
+        "rating": "Tolerant",
+        "scientificName": "Cucurbita pepo"
+    },
+    {
+        "name": "Asparagus",
+        "threshold": 4.1,
+        "rating": "Tolerant",
+        "scientificName": "Asparagus officinalis"
+    }
+]

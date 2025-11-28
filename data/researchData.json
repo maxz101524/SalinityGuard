@@ -1,0 +1,32 @@
+[
+    {
+        "concentration": 0,
+        "germinationRate": 96,
+        "seedlingLength": 2.8,
+        "label": "Control (0g)"
+    },
+    {
+        "concentration": 0.5,
+        "germinationRate": 88,
+        "seedlingLength": 2.4,
+        "label": "0.5g NaCl"
+    },
+    {
+        "concentration": 1.0,
+        "germinationRate": 76,
+        "seedlingLength": 1.8,
+        "label": "1.0g NaCl"
+    },
+    {
+        "concentration": 1.5,
+        "germinationRate": 64,
+        "seedlingLength": 1.1,
+        "label": "1.5g NaCl"
+    },
+    {
+        "concentration": 2.0,
+        "germinationRate": 32,
+        "seedlingLength": 0.4,
+        "label": "2.0g NaCl"
+    }
+]

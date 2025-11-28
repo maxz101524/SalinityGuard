@@ -1,0 +1,58 @@
+[
+  {
+    "zip": "60601",
+    "city": "Chicago",
+    "tds": 165,
+    "hardness": 135,
+    "source": "Lake Michigan"
+  },
+  {
+    "zip": "61820",
+    "city": "Champaign",
+    "tds": 320,
+    "hardness": 250,
+    "source": "Groundwater"
+  },
+  {
+    "zip": "62701",
+    "city": "Springfield",
+    "tds": 210,
+    "hardness": 180,
+    "source": "Surface Water"
+  },
+  {
+    "zip": "61602",
+    "city": "Peoria",
+    "tds": 450,
+    "hardness": 380,
+    "source": "Groundwater"
+  },
+  {
+    "zip": "61101",
+    "city": "Rockford",
+    "tds": 380,
+    "hardness": 310,
+    "source": "Groundwater"
+  },
+  {
+    "zip": "60007",
+    "city": "Elk Grove Village",
+    "tds": 180,
+    "hardness": 150,
+    "source": "Lake Michigan"
+  },
+  {
+    "zip": "62901",
+    "city": "Carbondale",
+    "tds": 190,
+    "hardness": 120,
+    "source": "Surface Water"
+  },
+  {
+    "zip": "60540",
+    "city": "Naperville",
+    "tds": 170,
+    "hardness": 140,
+    "source": "Lake Michigan"
+  }
+]

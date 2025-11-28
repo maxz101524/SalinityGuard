@@ -1,0 +1,107 @@
+{
+    "id": "root",
+    "question": "What is the primary symptom you are observing?",
+    "options": [
+        {
+            "label": "Leaf Discoloration",
+            "next": "discoloration"
+        },
+        {
+            "label": "Growth Issues",
+            "next": "growth"
+        },
+        {
+            "label": "Soil Appearance",
+            "next": "soil"
+        }
+    ],
+    "nodes": {
+        "discoloration": {
+            "question": "Describe the discoloration pattern:",
+            "options": [
+                {
+                    "label": "Browning/burning at leaf tips and edges",
+                    "result": "salt_burn"
+                },
+                {
+                    "label": "Yellowing between veins (Chlorosis)",
+                    "result": "nutrient_deficiency"
+                },
+                {
+                    "label": "Blue-green darkening of leaves",
+                    "result": "osmotic_stress"
+                }
+            ]
+        },
+        "growth": {
+            "question": "How is the growth affected?",
+            "options": [
+                {
+                    "label": "Stunted growth / smaller than normal leaves",
+                    "result": "stunting"
+                },
+                {
+                    "label": "Wilting despite adequate watering",
+                    "result": "physiological_drought"
+                }
+            ]
+        },
+        "soil": {
+            "question": "What does the soil surface look like?",
+            "options": [
+                {
+                    "label": "White crusty residue on surface",
+                    "result": "salt_accumulation"
+                },
+                {
+                    "label": "Hard, compacted surface",
+                    "result": "compaction"
+                }
+            ]
+        }
+    },
+    "results": {
+        "salt_burn": {
+            "title": "Salt Burn (Marginal Necrosis)",
+            "description": "Accumulation of toxic ions (Na+ and Cl-) at leaf edges causes tissue death.",
+            "remediation": "Flush soil with fresh water (leaching). Improve drainage. Switch to lower salinity water source.",
+            "image": "/images/salt_burn.png"
+        },
+        "nutrient_deficiency": {
+            "title": "Nutrient Deficiency (Induced)",
+            "description": "High salinity can compete with nutrient uptake (e.g., Na+ vs K+, Cl- vs NO3-), mimicking deficiencies.",
+            "remediation": "Test soil salinity before adding fertilizer. Adding more fertilizer to saline soil can worsen the problem.",
+            "image": "/images/chlorosis.png"
+        },
+        "osmotic_stress": {
+            "title": "Osmotic Stress",
+            "description": "High salt concentration makes it harder for roots to absorb water, leading to darker, thicker leaves.",
+            "remediation": "Maintain higher soil moisture levels to dilute salts. Avoid letting soil dry out completely.",
+            "image": "/images/osmotic_stress.png"
+        },
+        "stunting": {
+            "title": "Stunted Growth",
+            "description": "Energy is diverted from growth to osmotic adjustment. Cells expand less.",
+            "remediation": "Select salt-tolerant varieties. Improve soil organic matter to buffer salts.",
+            "image": "/images/stunted_growth.png"
+        },
+        "physiological_drought": {
+            "title": "Physiological Drought",
+            "description": "Plants wilt because soil water potential is too low due to salts, even if soil is wet.",
+            "remediation": "Leach soil with low-salt water. Ensure drainage is adequate.",
+            "image": "/images/wilting.png"
+        },
+        "salt_accumulation": {
+            "title": "Visible Salt Crust",
+            "description": "Evaporation leaves dissolved salts behind on the soil surface.",
+            "remediation": "Scrape off surface crust. Irrigate heavily to push salts below the root zone.",
+            "image": "/images/salt_crust.png"
+        },
+        "compaction": {
+            "title": "Soil Compaction",
+            "description": "High sodium can disperse soil particles, destroying structure (sodicity).",
+            "remediation": "Add gypsum (calcium sulfate) to displace sodium. Incorporate organic matter.",
+            "image": "/images/compaction.png"
+        }
+    }
+}
