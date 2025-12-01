@@ -1,16 +1,25 @@
 "use client";
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { RiskGauge } from './RiskGauge';
 import waterData from '../data/waterQuality.json';
 import cropData from '../data/cropTolerance.json';
 import { AlertCircle, Droplets, Sprout, MapPin } from 'lucide-react';
 
+interface CalculationResult {
+    riskLevel: 'Low' | 'Moderate' | 'High' | 'Very High';
+    score: number;
+    tds: number;
+    thresholdTDS: number;
+    cropName: string;
+    waterSource: string;
+}
+
 export function SalinityCalculator() {
     const [zipCode, setZipCode] = useState('');
     const [selectedCrop, setSelectedCrop] = useState('');
     const [waterSource, setWaterSource] = useState('Municipal Tap');
-    const [result, setResult] = useState<any>(null);
+    const [result, setResult] = useState<CalculationResult | null>(null);
     const [loading, setLoading] = useState(false);
 
     const handleCalculate = () => {
@@ -23,7 +32,7 @@ export function SalinityCalculator() {
 
             // Default values if zip not found (fallback logic)
             const tds = waterInfo ? waterInfo.tds : (waterSource === 'Well Water' ? 400 : 200);
-            const hardness = waterInfo ? waterInfo.hardness : 150;
+            // hardness was unused
 
             // 2. Find Crop Data
             const cropInfo = cropData.find(c => c.name === selectedCrop);
@@ -35,7 +44,7 @@ export function SalinityCalculator() {
             const thresholdTDS = threshold * 640;
             const ratio = tds / thresholdTDS;
 
-            let riskLevel = 'Low';
+            let riskLevel: CalculationResult['riskLevel'] = 'Low';
             let score = 0;
 
             if (ratio < 0.5) {
@@ -191,7 +200,7 @@ export function SalinityCalculator() {
                 ) : (
                     <div className="h-full flex flex-col items-center justify-center text-gray-400 bg-gray-50 rounded-2xl border-2 border-dashed border-gray-200 p-8">
                         <Sprout className="w-16 h-16 mb-4 opacity-20" />
-                        <p className="text-center">Select your parameters and click "Assess Risk" to see your personalized report.</p>
+                        <p className="text-center">Select your parameters and click &quot;Assess Risk&quot; to see your personalized report.</p>
                     </div>
                 )}
             </div>
