@@ -25,17 +25,17 @@
                 {
                     "label": "Browning/burning at leaf tips and edges",
                     "result": "salt_burn",
-                    "image": "https://images.unsplash.com/photo-1591857177580-dc82b9e4e119?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/salt_burn.png"
                 },
                 {
                     "label": "Yellowing between veins (Chlorosis)",
                     "result": "nutrient_deficiency",
-                    "image": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/chlorosis.png"
                 },
                 {
                     "label": "Blue-green darkening of leaves",
                     "result": "osmotic_stress",
-                    "image": "https://images.unsplash.com/photo-1520412099551-62b6bafeb5bb?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/osmotic_stress.png"
                 }
             ]
         },
@@ -45,12 +45,12 @@
                 {
                     "label": "Stunted growth / smaller than normal leaves",
                     "result": "stunting",
-                    "image": "https://images.unsplash.com/photo-1457530378979-b7d95063db9e?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/stunted_growth.png"
                 },
                 {
                     "label": "Wilting despite adequate watering",
                     "result": "physiological_drought",
-                    "image": "https://images.unsplash.com/photo-1599598425947-736d00d93706?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/wilting.png"
                 }
             ]
         },
@@ -60,12 +60,12 @@
                 {
                     "label": "White crusty residue on surface",
                     "result": "salt_accumulation",
-                    "image": "https://images.unsplash.com/photo-1627920769842-6887c6df05ca?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/salt_crust.png"
                 },
                 {
                     "label": "Hard, compacted surface",
                     "result": "compaction",
-                    "image": "https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=80&w=800&auto=format&fit=crop"
+                    "image": "/images/compaction.png"
                 }
             ]
         }
