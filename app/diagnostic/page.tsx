@@ -7,10 +7,10 @@ export default function DiagnosticPage() {
             <div className="max-w-4xl mx-auto">
                 <div className="text-center mb-12">
                     <h1 className="text-3xl font-bold text-green-900 sm:text-4xl mb-4">
-                        Symptom Diagnostic Guide
+                        Plant Symptom Checker
                     </h1>
                     <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                        Identify potential salt stress issues by observing your plants. Follow the decision tree to find solutions.
+                        Check your plants for signs of salt stress. Answer a few simple questions to find out what's wrong.
                     </p>
                 </div>
 

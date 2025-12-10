@@ -49,12 +49,12 @@ export default function Home() {
 
 
             <motion.h1 variants={itemVariants} className="text-5xl md:text-7xl font-serif font-bold tracking-tight mb-8 text-white leading-tight">
-              Cultivating Science <br />
-              <span className="text-green-300 italic">in Your Garden</span>
+              Science-Backed Gardening <br />
+              <span className="text-green-300 italic">Made Simple</span>
             </motion.h1>
 
             <motion.p variants={itemVariants} className="text-xl md:text-2xl text-green-50/90 mb-12 leading-relaxed max-w-2xl font-light">
-              Bridging the gap between biological research and home gardening. Assess salinity risk, diagnose symptoms, and apply scientific evidence to protect your plants.
+              Simple tools to help you grow healthier plants. Check for salt stress and get expert advice.
             </motion.p>
 
             <motion.div variants={itemVariants} className="flex flex-wrap gap-6">
@@ -62,13 +62,13 @@ export default function Home() {
                 href="/calculator"
                 className="group inline-flex items-center px-8 py-4 rounded-full bg-accent text-white font-bold text-lg hover:bg-accent-hover transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1"
               >
-                Start Assessment <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                Check Your Soil <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
                 href="/education"
                 className="inline-flex items-center px-8 py-4 rounded-full border border-white/30 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg hover:bg-white/20 transition-all"
               >
-                Explore Research
+                Learn More
               </Link>
             </motion.div>
           </motion.div>
@@ -92,12 +92,12 @@ export default function Home() {
                 <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-500">
                   <Calculator className="w-8 h-8" />
                 </div>
-                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors">Salinity Calculator</h2>
+                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors">Soil Health Calculator</h2>
                 <p className="text-gray-600 mb-8 leading-relaxed">
-                  Input your water source and crop type to get a personalized risk assessment based on electrical conductivity models.
+                  Input your water source and crop type to see if your plants are at risk from salt.
                 </p>
                 <span className="text-primary font-bold flex items-center group-hover:translate-x-2 transition-transform">
-                  Calculate Risk <ArrowRight className="ml-2 w-5 h-5" />
+                  Check Soil Health <ArrowRight className="ml-2 w-5 h-5" />
                 </span>
               </div>
             </div>
@@ -111,12 +111,12 @@ export default function Home() {
                 <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-8 text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-500">
                   <Stethoscope className="w-8 h-8" />
                 </div>
-                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">Symptom Diagnostic</h2>
+                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">Plant Symptom Checker</h2>
                 <p className="text-gray-600 mb-8 leading-relaxed">
-                  Identify salt stress visually. Our interactive decision tree helps you distinguish salinity issues from nutrient deficiencies.
+                  Identify salt stress visually. Our simple guide helps you figure out what's wrong with your plants.
                 </p>
                 <span className="text-blue-600 font-bold flex items-center group-hover:translate-x-2 transition-transform">
-                  Diagnose Issues <ArrowRight className="ml-2 w-5 h-5" />
+                  Check Symptoms <ArrowRight className="ml-2 w-5 h-5" />
                 </span>
               </div>
             </div>
@@ -130,12 +130,12 @@ export default function Home() {
                 <div className="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-8 text-amber-600 group-hover:bg-amber-600 group-hover:text-white transition-colors duration-500">
                   <BookOpen className="w-8 h-8" />
                 </div>
-                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-amber-600 transition-colors">Research & Science</h2>
+                <h2 className="text-3xl font-serif font-bold text-gray-900 mb-4 group-hover:text-amber-600 transition-colors">Gardening Science</h2>
                 <p className="text-gray-600 mb-8 leading-relaxed">
-                  Explore the biology behind salinity stress. View germination data and understand osmotic pressure through interactive graphs.
+                  Learn the science behind healthy plants. Understand how salt affects growth with easy-to-read charts.
                 </p>
                 <span className="text-amber-600 font-bold flex items-center group-hover:translate-x-2 transition-transform">
-                  Read Research <ArrowRight className="ml-2 w-5 h-5" />
+                  Learn More <ArrowRight className="ml-2 w-5 h-5" />
                 </span>
               </div>
             </div>

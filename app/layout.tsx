@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
-  title: "Salinity Risk Assessment Tool",
+  title: "SalinityGuard - Garden Health",
   description: "Assess soil salinity risk and get personalized gardening recommendations.",
 };
 
@@ -36,7 +36,7 @@ export default function RootLayout({
                   Calculator
                 </Link>
                 <Link href="/diagnostic" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors tracking-wide uppercase">
-                  Diagnostic
+                  Symptom Checker
                 </Link>
                 <Link href="/education" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors tracking-wide uppercase">
                   Research

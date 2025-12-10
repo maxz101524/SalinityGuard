@@ -88,5 +88,23 @@
         "threshold": 4.1,
         "rating": "Tolerant",
         "scientificName": "Asparagus officinalis"
+    },
+    {
+        "name": "Soybean",
+        "threshold": 5.0,
+        "rating": "Moderately Tolerant",
+        "scientificName": "Glycine max"
+    },
+    {
+        "name": "Wheat",
+        "threshold": 6.0,
+        "rating": "Tolerant",
+        "scientificName": "Triticum aestivum"
+    },
+    {
+        "name": "Alfalfa (Hay)",
+        "threshold": 2.0,
+        "rating": "Moderately Sensitive",
+        "scientificName": "Medicago sativa"
     }
 ]
